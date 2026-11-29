@@ -1,27 +1,27 @@
 {
   "benchmark_name": "Sovereign Workbench Expanded Evaluation Suite v2",
-  "mode": "dry_run",
-  "retrieval_mode": "semantic",
+  "mode": "live",
+  "retrieval_mode": "hybrid",
   "vector_store_backend": "sqlite",
   "models": {
     "text": "llama3.2:3b",
     "vision": "qwen2.5vl:3b"
   },
-  "timestamp": "2026-11-26T23:35:30+05:30",
+  "timestamp": "2026-11-28T16:24:28+05:30",
   "summary": {
     "total_qa_cases": 26,
     "answerable_accuracy": 1.0,
-    "refusal_accuracy": 1.0,
-    "overall_pass_rate": 1.0,
-    "claim_support_rate": 1.0,
-    "median_latency_seconds": 0.0,
-    "p95_latency_seconds": 0.0,
+    "refusal_accuracy": 0.0,
+    "overall_pass_rate": 0.7692,
+    "claim_support_rate": 0.3462,
+    "median_latency_seconds": 13.8895,
+    "p95_latency_seconds": 17107.757,
     "mean_recall_at_k": 1.0,
-    "mean_mrr_at_k": 1.0
+    "mean_mrr_at_k": 0.7917
   },
   "hardware": {
-    "process_rss_mb": 154.39,
-    "system_ram_percent": 56.7,
+    "process_rss_mb": 216.38,
+    "system_ram_percent": 76.4,
     "gpu": null
   },
   "results": [
@@ -29,183 +29,183 @@
       "id": "Q01",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "deterministic_policy_evidence_extraction",
+      "latency_seconds": 0.4145
     },
     {
       "id": "Q02",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 23.1812
     },
     {
       "id": "Q03",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 13.6078
     },
     {
       "id": "Q04",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 18.9101
     },
     {
       "id": "Q05",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "deterministic_evidence_extraction",
+      "latency_seconds": 0.0655
     },
     {
       "id": "Q06",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 19.3735
     },
     {
       "id": "Q07",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 8.8555
     },
     {
       "id": "Q08",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 12.1251
     },
     {
       "id": "Q09",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 10.4055
     },
     {
       "id": "Q10",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 11.3294
     },
     {
       "id": "Q11",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "deterministic_policy_evidence_extraction",
+      "latency_seconds": 0.0692
     },
     {
       "id": "Q12",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "deterministic_policy_evidence_extraction",
+      "latency_seconds": 0.0705
     },
     {
       "id": "Q13",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 14.1712
     },
     {
       "id": "Q14",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 14.3816
     },
     {
       "id": "Q15",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 20.6439
     },
     {
       "id": "Q16",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 10.6222
     },
     {
       "id": "Q17",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 19.9745
     },
     {
       "id": "Q18",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 23.5989
     },
     {
       "id": "Q19",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 7.0831
     },
     {
       "id": "Q20",
       "answerable": true,
       "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "answer_method": "local_llm",
+      "latency_seconds": 21.2135
     },
     {
       "id": "Q21",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 29.7724
     },
     {
       "id": "Q22",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 22800.4186
     },
     {
       "id": "Q23",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 28556.1704
     },
     {
       "id": "Q24",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 12.1562
     },
     {
       "id": "Q25",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 25.5075
     },
     {
       "id": "Q26",
       "answerable": false,
-      "passed": true,
-      "answer_method": "dry_run",
-      "latency_seconds": 0.0
+      "passed": false,
+      "answer_method": "local_llm",
+      "latency_seconds": 9.8352
     }
   ]
 }
