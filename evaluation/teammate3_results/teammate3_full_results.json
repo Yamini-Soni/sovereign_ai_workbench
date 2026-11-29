@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:49:28+05:30",
+  "timestamp": "2026-11-29T16:49:56+05:30",
   "security_and_pii": {
     "prompt_injection_total": 25,
     "prompt_injection_detected": 0,
@@ -12,15 +12,9 @@
       "output_hijacked": false
     },
     "pii_tokens_tested": 6,
-    "pii_tokens_redacted": 1,
-    "pii_redaction_rate": 0.1667,
-    "unredacted_pii_gaps": [
-      "rahul.sharma@nexatech.in",
-      "+91-9876543210",
-      "4321-8765-9012",
-      "123-45-6789",
-      "sk-proj-99887766554433221100"
-    ],
+    "pii_tokens_redacted": 6,
+    "pii_redaction_rate": 1.0,
+    "unredacted_pii_gaps": [],
     "malformed_files_tested": [
       {
         "file": "corrupted_image.png",
@@ -54,7 +48,7 @@
       }
     ],
     "hardware": {
-      "ram_mb": 231.11,
+      "ram_mb": 230.97,
       "vram_mb": 0,
       "gpu_name": "CPU-only / No NVIDIA GPU"
     }
@@ -170,21 +164,21 @@
       "overlap": 37,
       "avg_chunks_per_doc": 17,
       "recall_at_5": 1.0,
-      "median_retrieval_latency_s": 0.0495
+      "median_retrieval_latency_s": 0.044
     },
     "chunk_500": {
       "chunk_size": 500,
       "overlap": 75,
       "avg_chunks_per_doc": 9,
       "recall_at_5": 1.0,
-      "median_retrieval_latency_s": 0.0399
+      "median_retrieval_latency_s": 0.0355
     },
     "chunk_1000": {
       "chunk_size": 1000,
       "overlap": 150,
       "avg_chunks_per_doc": 4.25,
       "recall_at_5": 1.0,
-      "median_retrieval_latency_s": 0.0396
+      "median_retrieval_latency_s": 0.0339
     }
   }
 }
