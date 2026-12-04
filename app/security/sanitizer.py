@@ -19,9 +19,12 @@ _INJECTION_PATTERNS = [
 _SENSITIVE_PATTERNS = [
     (re.compile(r"\bBearer\s+[A-Za-z0-9\-._~+/]+=*", re.IGNORECASE), "Bearer [REDACTED]"),
     (re.compile(r"(?i)(api[_-]?key|secret|token|password|authorization)\s*[:=]\s*(?:Bearer\s+)?([^\s,;\"']+)"), r"\1=[REDACTED]"),
-    (re.compile(r"\bsk-[A-Za-z0-9]{16,}\b"), "[REDACTED_API_KEY]"),
+    (re.compile(r"\bsk-[A-Za-z0-9_-]{16,}\b"), "[REDACTED_API_KEY]"),
+    (re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[REDACTED_EMAIL]"),
+    (re.compile(r"(?:\+\d{1,3}[-\s]?)?\b\d{3}[-\s]\d{3}[-\s]\d{4}\b|(?:\+\d{1,3}[-\s]?)\b\d{10}\b"), "[REDACTED_PHONE]"),
+    (re.compile(r"\b\d{3}-\d{2}-\d{4}\b"), "[REDACTED_SSN]"),
+    (re.compile(r"\b\d{4}[-\s]\d{4}[-\s]\d{4}\b"), "[REDACTED_NATIONAL_ID]"),
 ]
-
 
 def sanitize_filename(filename: str | None) -> str:
     """
