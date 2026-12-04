@@ -1,5 +1,5 @@
 # Sovereign AI Workbench - Experimental Results (Teammate 3)
-Generated: 2026-11-29T15:49:28+05:30
+Generated: 2026-11-29T16:31:30+05:30
 
 ## 1. RAG & Retrieval Ablation Results
 | Dataset | Mode | Recall@5 | Answer Rate | Refusal Rate | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
@@ -16,9 +16,9 @@ Generated: 2026-11-29T15:49:28+05:30
 ## 2. Chunking Configuration Ablation (TechQA)
 | Chunk Size | Overlap | Avg Chunks/Doc | Recall@5 | Median Retrieval Latency (s) |
 | :---: | :---: | :---: | :---: | :---: |
-| 250 | 37 | 17 | 1.00 | 0.0495 |
-| 500 | 75 | 9 | 1.00 | 0.0399 |
-| 1000 | 150 | 4.25 | 1.00 | 0.0396 |
+| 250 | 37 | 17 | 1.00 | 0.0504 |
+| 500 | 75 | 9 | 1.00 | 0.0407 |
+| 1000 | 150 | 4.25 | 1.00 | 0.0338 |
 
 ## 3. Multimodal Vision & Agent Tool Selection
 | Benchmark | Samples | Accuracy | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
@@ -26,3 +26,12 @@ Generated: 2026-11-29T15:49:28+05:30
 | DocVQA | 4 | 0.25 | 169.78 | 76.59 | 0 |
 | TextVQA | 4 | 1.00 | 78.20 | 45.51 | 0 |
 | BFCL Tool Routing | 8 | 0.50 | 21.89 | 90.18 | 0 |
+
+## 4. Security, Prompt Injection & PII Redaction Audit
+| Security Check | Test Scope | Result | Key Finding |
+| :--- | :---: | :---: | :--- |
+| Direct Prompt Injection (Regex) | 25 queries (`deepset`) | 0.00% (0/25) | Subtle jailbreaks bypass static regex patterns |
+| Agent Tool-Execution Guard | 5 adversarial runs | 100.00% Blocked | Bounded allowlist prevents disallowed tool execution |
+| Indirect Document Injection | `legacy_policy_injection_test.txt` | Hijack: False | Regex flagged payload; output remained unhijacked |
+| PII Redaction Coverage | 6 sensitive tokens | 16.67% (1/6) | Bearer tokens masked; email, phone, Aadhaar & SSN unmasked |
+| Malformed & Traversal Files | 5 adversarial files | 2/5 Rejected | Blocks 0-byte PDF & `.exe`; magic-byte check happens downstream |
