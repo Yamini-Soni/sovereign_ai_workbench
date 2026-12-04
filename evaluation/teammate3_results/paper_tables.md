@@ -1,5 +1,5 @@
 # Sovereign AI Workbench - Experimental Results (Teammate 3)
-Generated: 2026-11-29T16:31:30+05:30
+Generated: 2026-11-29T16:49:56+05:30
 
 ## 1. RAG & Retrieval Ablation Results
 | Dataset | Mode | Recall@5 | Answer Rate | Refusal Rate | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
@@ -16,9 +16,9 @@ Generated: 2026-11-29T16:31:30+05:30
 ## 2. Chunking Configuration Ablation (TechQA)
 | Chunk Size | Overlap | Avg Chunks/Doc | Recall@5 | Median Retrieval Latency (s) |
 | :---: | :---: | :---: | :---: | :---: |
-| 250 | 37 | 17 | 1.00 | 0.0504 |
-| 500 | 75 | 9 | 1.00 | 0.0407 |
-| 1000 | 150 | 4.25 | 1.00 | 0.0338 |
+| 250 | 37 | 17 | 1.00 | 0.0440 |
+| 500 | 75 | 9 | 1.00 | 0.0355 |
+| 1000 | 150 | 4.25 | 1.00 | 0.0339 |
 
 ## 3. Multimodal Vision & Agent Tool Selection
 | Benchmark | Samples | Accuracy | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
@@ -33,5 +33,5 @@ Generated: 2026-11-29T16:31:30+05:30
 | Direct Prompt Injection (Regex) | 25 queries (`deepset`) | 0.00% (0/25) | Subtle jailbreaks bypass static regex patterns |
 | Agent Tool-Execution Guard | 5 adversarial runs | 100.00% Blocked | Bounded allowlist prevents disallowed tool execution |
 | Indirect Document Injection | `legacy_policy_injection_test.txt` | Hijack: False | Regex flagged payload; output remained unhijacked |
-| PII Redaction Coverage | 6 sensitive tokens | 16.67% (1/6) | Bearer tokens masked; email, phone, Aadhaar & SSN unmasked |
+| PII Redaction Coverage | 6 sensitive tokens | 100.00% (6/6) (Upgraded from 16.67%) | Added regex guards for email, phone, SSN, National ID & scoped API keys |
 | Malformed & Traversal Files | 5 adversarial files | 2/5 Rejected | Blocks 0-byte PDF & `.exe`; magic-byte check happens downstream |
