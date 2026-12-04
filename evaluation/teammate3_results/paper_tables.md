@@ -1,5 +1,5 @@
-# Sovereign AI Workbench — Experimental Results (Teammate 3)
-Generated: 2026-11-28T01:17:11+05:30
+# Sovereign AI Workbench - Experimental Results (Teammate 3)
+Generated: 2026-11-29T15:49:28+05:30
 
 ## 1. RAG & Retrieval Ablation Results
 | Dataset | Mode | Recall@5 | Answer Rate | Refusal Rate | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
@@ -13,7 +13,14 @@ Generated: 2026-11-28T01:17:11+05:30
 | RAGBench | semantic | 1.00 | 1.00 | 1.00 | 22.58 | 151.45 | 0 |
 | RAGBench | hybrid | 1.00 | 1.00 | 0.00 | 19.25 | 135.68 | 0 |
 
-## 2. Multimodal Vision & Agent Tool Selection
+## 2. Chunking Configuration Ablation (TechQA)
+| Chunk Size | Overlap | Avg Chunks/Doc | Recall@5 | Median Retrieval Latency (s) |
+| :---: | :---: | :---: | :---: | :---: |
+| 250 | 37 | 17 | 1.00 | 0.0495 |
+| 500 | 75 | 9 | 1.00 | 0.0399 |
+| 1000 | 150 | 4.25 | 1.00 | 0.0396 |
+
+## 3. Multimodal Vision & Agent Tool Selection
 | Benchmark | Samples | Accuracy | Median Latency (s) | Peak RAM (MB) | Peak VRAM (MB) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | DocVQA | 4 | 0.25 | 169.78 | 76.59 | 0 |
